@@ -9,7 +9,68 @@ function Notifications() {
   }, []);
 
   async function loadNotifications() {
-    const data = await getNotifications();
+    const data = [
+  {
+    ID: "1",
+    Type: "Placement",
+    Message: "Microsoft Hiring",
+    Timestamp: "2026-06-04 17:12:01"
+  },
+  {
+    ID: "2",
+    Type: "Placement",
+    Message: "AMD Hiring",
+    Timestamp: "2026-06-04 16:50:01"
+  },
+  {
+    ID: "3",
+    Type: "Result",
+    Message: "End Sem Results",
+    Timestamp: "2026-06-04 16:15:46"
+  },
+  {
+    ID: "4",
+    Type: "Result",
+    Message: "Internal Results",
+    Timestamp: "2026-06-04 09:46:01"
+  },
+  {
+    ID: "5",
+    Type: "Event",
+    Message: "Tech Fest",
+    Timestamp: "2026-06-04 12:00:00"
+  },
+  {
+    ID: "6",
+    Type: "Event",
+    Message: "Hackathon",
+    Timestamp: "2026-06-04 11:00:00"
+  },
+  {
+    ID: "7",
+    Type: "Placement",
+    Message: "Google Hiring",
+    Timestamp: "2026-06-04 15:00:00"
+  },
+  {
+    ID: "8",
+    Type: "Result",
+    Message: "Project Review",
+    Timestamp: "2026-06-04 14:00:00"
+  },
+  {
+    ID: "9",
+    Type: "Event",
+    Message: "Cultural Fest",
+    Timestamp: "2026-06-04 13:00:00"
+  },
+  {
+    ID: "10",
+    Type: "Placement",
+    Message: "Amazon Hiring",
+    Timestamp: "2026-06-04 18:00:00"
+  }
+];
     console.log("Notifications Data:", data);
 
     const priority = {
